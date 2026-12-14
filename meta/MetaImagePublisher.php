@@ -113,7 +113,7 @@ class MetaImagePublisher
      * @throws Exception
      */
     
-    function getFacebookUserInfo(string $accessToken): array
+    private function getFacebookUserInfo(string $accessToken): array
     {
         $url = sprintf(
             'https://graph.facebook.com/%s/me?fields=%s&access_token=%s',
