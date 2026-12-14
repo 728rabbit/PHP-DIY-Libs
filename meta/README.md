@@ -9,8 +9,8 @@ $publisher = new \App\Libs\meta\MetaImagePublisher(
 $message = "your content here";
 
 // Single image
-/*$result1 = $publisher->publish($message, [
-	'https://upa88.com/cache/6c991949f4f40ab41a75ec139151b1cb.jpg'
+/*$result = $publisher->publish($message, [
+	'https://example.com/6c991949f4f40ab41a75ec139151b1cb.jpg'
 ]);*/
 
 // Multiple images (recommended 2–10)
